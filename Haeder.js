@@ -4,7 +4,7 @@ const Header = () => {
         <header>                
             <h1>My Website</h1>
             <p>Giriraj </p>
-            <p>React project 30 dec </p>
+            <p>React project 30 dec 2026 </p>
         </header>
     );
 }
